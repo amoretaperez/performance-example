@@ -1,0 +1,11 @@
+username,password,nombre,rol,email,ciudad
+juan.perez,pass123,Juan Pérez,admin,juan@test.com,Santo Domingo
+maria.garcia,pass456,María García,cliente,maria@test.com,Santiago
+carlos.lopez,pass789,Carlos López,cliente,carlos@test.com,La Vega
+ana.martinez,pass000,Ana Martínez,vendedor,ana@test.com,San Pedro
+pedro.sanchez,pass111,Pedro Sánchez,cliente,pedro@test.com,Puerto Plata
+laura.torres,pass222,Laura Torres,vendedor,laura@test.com,Higüey
+luis.hernandez,pass333,Luis Hernández,cliente,luis@test.com,Barahona
+sofia.ramirez,pass444,Sofía Ramírez,admin,sofia@test.com,Moca
+diego.flores,pass555,Diego Flores,cliente,diego@test.com,Bonao
+valentina.cruz,pass666,Valentina Cruz,vendedor,vale@test.com,Azua
